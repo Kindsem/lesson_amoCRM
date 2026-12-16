@@ -1,0 +1,16 @@
+@media (min-width: 46rem) {
+  .lesson-hero {
+    padding-block: var(--space-hero);
+    padding-inline: max(var(--space-lg), calc((100% - var(--size-content)) / 2 + var(--space-lg)));
+  }
+
+  .lesson {
+    grid-template-columns: var(--size-sidebar) minmax(0, 1fr);
+  }
+
+  .lesson-nav {
+    position: sticky;
+    inset-block-start: var(--space-md);
+    align-self: start;
+  }
+}
